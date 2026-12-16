@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 480" width="1400" height="480">
+  <rect width="1400" height="480" fill="#FFFFFF"/>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3A8BFF"/><stop offset="1" stop-color="#0A47E0"/></linearGradient></defs>
+  <g transform="translate(120 100) scale(0.2734)">
+    <path d="M300 0H724C940 0 1024 84 1024 300V724C1024 940 940 1024 724 1024H300C84 1024 0 940 0 724V300C0 84 84 0 300 0Z" fill="url(#bg)"/>
+    <path d="M688.8 335.2A250 250 0 1 0 688.8 688.8" fill="none" stroke="#fff" stroke-width="120" stroke-linecap="round"/>
+    <circle cx="770" cy="512" r="62" fill="#fff"/>
+  </g>
+  <text x="460" y="298" font-family="SF Pro Display, -apple-system, Inter, Helvetica Neue, Arial, sans-serif" font-size="190" font-weight="600" letter-spacing="-6" fill="#1D1D1F">cotec</text>
+</svg>
