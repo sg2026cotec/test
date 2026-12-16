@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 640" width="1440" height="640">
+<rect width="1440" height="640" fill="#F5F5F7"/>
+<g transform="translate(40 40)"><rect width="660" height="260" rx="28" fill="#fff"/>
+  <defs><linearGradient id="ggraphite" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5A5A5F"/><stop offset="1" stop-color="#1D1D1F"/></linearGradient></defs>
+  <g transform="translate(40 50) scale(0.1563)"><path d="M300 0H724C940 0 1024 84 1024 300V724C1024 940 940 1024 724 1024H300C84 1024 0 940 0 724V300C0 84 84 0 300 0Z" fill="url(#ggraphite)"/><path d="M688.8 335.2A250 250 0 1 0 688.8 688.8" fill="none" stroke="#fff" stroke-width="120" stroke-linecap="round"/><circle cx="770" cy="512" r="62" fill="#fff"/></g>
+  <text x="240" y="160" font-family="SF Pro Display, -apple-system, Inter, Helvetica Neue, Arial, sans-serif" font-size="108" font-weight="600" letter-spacing="-3" fill="#1D1D1F">cotec</text>
+  <text x="40" y="238" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="500" fill="#86868B">Graphite · #5A5A5F → #1D1D1F</text></g><g transform="translate(740 40)"><rect width="660" height="260" rx="28" fill="#fff"/>
+  <defs><linearGradient id="gvert" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34D07A"/><stop offset="1" stop-color="#0E9F4F"/></linearGradient></defs>
+  <g transform="translate(40 50) scale(0.1563)"><path d="M300 0H724C940 0 1024 84 1024 300V724C1024 940 940 1024 724 1024H300C84 1024 0 940 0 724V300C0 84 84 0 300 0Z" fill="url(#gvert)"/><path d="M688.8 335.2A250 250 0 1 0 688.8 688.8" fill="none" stroke="#fff" stroke-width="120" stroke-linecap="round"/><circle cx="770" cy="512" r="62" fill="#fff"/></g>
+  <text x="240" y="160" font-family="SF Pro Display, -apple-system, Inter, Helvetica Neue, Arial, sans-serif" font-size="108" font-weight="600" letter-spacing="-3" fill="#1D1D1F">cotec</text>
+  <text x="40" y="238" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="500" fill="#86868B">Vert · #34D07A → #0E9F4F</text></g><g transform="translate(40 340)"><rect width="660" height="260" rx="28" fill="#fff"/>
+  <defs><linearGradient id="gorange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFA53A"/><stop offset="1" stop-color="#F0640A"/></linearGradient></defs>
+  <g transform="translate(40 50) scale(0.1563)"><path d="M300 0H724C940 0 1024 84 1024 300V724C1024 940 940 1024 724 1024H300C84 1024 0 940 0 724V300C0 84 84 0 300 0Z" fill="url(#gorange)"/><path d="M688.8 335.2A250 250 0 1 0 688.8 688.8" fill="none" stroke="#fff" stroke-width="120" stroke-linecap="round"/><circle cx="770" cy="512" r="62" fill="#fff"/></g>
+  <text x="240" y="160" font-family="SF Pro Display, -apple-system, Inter, Helvetica Neue, Arial, sans-serif" font-size="108" font-weight="600" letter-spacing="-3" fill="#1D1D1F">cotec</text>
+  <text x="40" y="238" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="500" fill="#86868B">Orange · #FFA53A → #F0640A</text></g><g transform="translate(740 340)"><rect width="660" height="260" rx="28" fill="#fff"/>
+  <defs><linearGradient id="gindigo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7B6CFF"/><stop offset="1" stop-color="#4A2FD6"/></linearGradient></defs>
+  <g transform="translate(40 50) scale(0.1563)"><path d="M300 0H724C940 0 1024 84 1024 300V724C1024 940 940 1024 724 1024H300C84 1024 0 940 0 724V300C0 84 84 0 300 0Z" fill="url(#gindigo)"/><path d="M688.8 335.2A250 250 0 1 0 688.8 688.8" fill="none" stroke="#fff" stroke-width="120" stroke-linecap="round"/><circle cx="770" cy="512" r="62" fill="#fff"/></g>
+  <text x="240" y="160" font-family="SF Pro Display, -apple-system, Inter, Helvetica Neue, Arial, sans-serif" font-size="108" font-weight="600" letter-spacing="-3" fill="#1D1D1F">cotec</text>
+  <text x="40" y="238" font-family="Inter, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="500" fill="#86868B">Indigo · #7B6CFF → #4A2FD6</text></g>
+</svg>
