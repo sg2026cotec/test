@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "openlegi-legifrance": {
-      "type": "http",
-      "url": "https://mcp.openlegi.fr/legifrance/mcp"
-    }
-  }
-}
