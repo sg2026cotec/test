@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "figma-context": {
+      "command": "npx",
+      "args": ["-y", "figma-developer-mcp@0.13.3", "--stdio", "--no-telemetry"],
+      "env": {
+        "FIGMA_API_KEY": "${FIGMA_API_KEY:-}"
+      }
+    }
+  }
+}
