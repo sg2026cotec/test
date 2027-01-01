@@ -1,13 +1,139 @@
 {
+  "enabledPlugins": {
+    "replica-skill@replica-skill": true,
+    "rea@rea": true,
+    "mattpocock-skills@mattpocock": true,
+    "ecc@ecc": true,
+    "andrej-karpathy-skills@karpathy-skills": true,
+    "example-skills@anthropic-agent-skills": true,
+    "ui-ux-pro-max@ui-ux-pro-max-skill": true,
+    "gstack@gstack": true,
+    "taste-skill@taste-skill": true,
+    "impeccable@impeccable": true,
+    "agent-skills@addy-agent-skills": true,
+    "agent-reach@agent-reach": true,
+    "claude-mem@thedotmack": true,
+    "hyperframes@hyperframes": true,
+    "understand-anything@understand-anything": true,
+    "career-ops@career-ops": true,
+    "ppt-master@ppt-master": true,
+    "diagram-design@diagram-design": true,
+    "hallmark@hallmark": true
+  },
   "extraKnownMarketplaces": {
     "replica-skill": {
       "source": {
         "source": "github",
         "repo": "Jakeschincariol/replica-skill"
       }
+    },
+    "rea": {
+      "source": {
+        "source": "github",
+        "repo": "morluto/rea"
+      }
+    },
+    "mattpocock": {
+      "source": {
+        "source": "github",
+        "repo": "mattpocock/skills"
+      }
+    },
+    "ecc": {
+      "source": {
+        "source": "github",
+        "repo": "affaan-m/ECC"
+      }
+    },
+    "karpathy-skills": {
+      "source": {
+        "source": "github",
+        "repo": "multica-ai/andrej-karpathy-skills"
+      }
+    },
+    "anthropic-agent-skills": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/skills"
+      }
+    },
+    "ui-ux-pro-max-skill": {
+      "source": {
+        "source": "github",
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill"
+      }
+    },
+    "gstack": {
+      "source": {
+        "source": "github",
+        "repo": "garrytan/gstack"
+      }
+    },
+    "taste-skill": {
+      "source": {
+        "source": "github",
+        "repo": "Leonxlnx/taste-skill"
+      }
+    },
+    "impeccable": {
+      "source": {
+        "source": "github",
+        "repo": "pbakaus/impeccable"
+      }
+    },
+    "addy-agent-skills": {
+      "source": {
+        "source": "github",
+        "repo": "addyosmani/agent-skills"
+      }
+    },
+    "agent-reach": {
+      "source": {
+        "source": "github",
+        "repo": "Panniantong/Agent-Reach"
+      }
+    },
+    "thedotmack": {
+      "source": {
+        "source": "github",
+        "repo": "thedotmack/claude-mem"
+      }
+    },
+    "hyperframes": {
+      "source": {
+        "source": "github",
+        "repo": "heygen-com/hyperframes"
+      }
+    },
+    "understand-anything": {
+      "source": {
+        "source": "github",
+        "repo": "Lum1104/Understand-Anything"
+      }
+    },
+    "career-ops": {
+      "source": {
+        "source": "github",
+        "repo": "santifer/career-ops"
+      }
+    },
+    "ppt-master": {
+      "source": {
+        "source": "github",
+        "repo": "hugohe3/ppt-master"
+      }
+    },
+    "diagram-design": {
+      "source": {
+        "source": "github",
+        "repo": "cathrynlavery/diagram-design"
+      }
+    },
+    "hallmark": {
+      "source": {
+        "source": "github",
+        "repo": "Nutlope/hallmark"
+      }
     }
-  },
-  "enabledPlugins": {
-    "replica-skill@replica-skill": true
   }
 }
