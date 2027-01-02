@@ -21,6 +21,8 @@ Les agents `cotec-*` lisent ce fichier avant de répondre. Tout champ « à comp
 - Types d'ouvrages : à compléter
 - Taille des opérations suivies : à compléter
 - Références que COTEC peut citer publiquement : à compléter
+- Architecte inscrit à l'Ordre dans l'équipe : à compléter
+- Assureur professionnel (MAF ou autre) et activités garanties : à compléter
 
 ## Règles internes
 
